@@ -9,4 +9,13 @@ wheels/
 # Virtual environments
 .venv
 
+# Secrets
 .env
+
+# Local tooling config
+.claude/
+
+# Files produced by the test scripts
+calculator/scratch.txt
+calculator/pkg/scratch.txt
+

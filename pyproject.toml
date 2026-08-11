@@ -1,7 +1,7 @@
 [project]
 name = "aiagent"
 version = "0.1.0"
-description = "Add your description here"
+description = "A command-line AI agent that reads, writes, and runs code within a sandboxed directory"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
